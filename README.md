@@ -272,4 +272,4 @@ python -m etl_scripts.load_to_postgres
 
 ## Author
 
-**Gerasimos Karathanos**: [LinkedIn](www.linkedin.com/in/gerasimos-karathanos) · [GitHub](https://github.com/GeraKara)
+**Gerasimos Karathanos**: [LinkedIn](https://www.linkedin.com/in/gerasimos-karathanos) · [GitHub](https://github.com/GeraKara)
